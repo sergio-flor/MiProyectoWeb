@@ -4,9 +4,9 @@ Proyecto web para aprender a utilizar Git y GitHub.
 
 ## Índice
 
-- Instalación
-- Estructura
-- Mejoras implementadas
+- [Instalación](#instalación)
+- [Estructura](#estructura)
+- [Mejoras implementadas](#mejoras-implementadas)
 
 ## Instalación
 
